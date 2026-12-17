@@ -67,10 +67,10 @@ body::before { /* jemná tečkovaná mřížka */
 
 /* -- hlavička -- */
 .me { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 28px; font: 13px var(--mono); color: var(--muted); transition: color .2s; }
-.me img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; filter: grayscale(1); transition: filter .4s;
-	box-shadow: 0 0 0 1.5px rgba(255,255,255,.12); }
+.me img { width: 40px; height: 40px; border-radius: 50%; object-fit: contain; padding: 5px; background: #e6e7ea;
+	box-shadow: 0 0 0 1.5px rgba(255,255,255,.12); transition: transform .4s cubic-bezier(.2,.7,.2,1); }
 .me:hover { color: var(--fg); }
-.me:hover img { filter: none; }
+.me:hover img { transform: rotate(-8deg) scale(1.06); }
 .me .back { opacity: .6; }
 h1 { font-size: 30px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; }
 .lead { font: 13px var(--mono); color: var(--muted); margin: 10px 0 32px; }
@@ -100,7 +100,6 @@ footer a:hover { color: var(--fg); }
 	h1 { font-size: 26px; }
 	.projects a { grid-template-columns: 1fr; }
 }
-@media (hover: none) { .me img { filter: none; } }
 @media (prefers-reduced-motion: no-preference) {
 	.rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
 	@keyframes rise { from { opacity: 0; transform: translateY(12px); filter: blur(4px); } }
