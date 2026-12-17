@@ -81,7 +81,11 @@ h1 { font-size: 30px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.
 	display: flex; align-items: center; gap: 8px; margin: 0 0 10px;
 	font: 400 11px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
 }
-.group-title svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
+.group-title svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; color: var(--accent, currentColor); filter: drop-shadow(0 0 6px var(--glow, transparent)); }
+/* decentní barva ikonky podle typu projektu */
+.group.apps  { --accent: #ffb35c; --glow: rgba(255,179,92,.35); }
+.group.games { --accent: #b98cff; --glow: rgba(185,140,255,.35); }
+.group.web   { --accent: #8fa6ff; --glow: rgba(143,166,255,.35); }
 .projects { list-style: none; border-top: 1px solid var(--line); }
 .projects li { border-bottom: 1px solid var(--line); }
 .projects a {
