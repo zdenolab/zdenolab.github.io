@@ -76,6 +76,12 @@ h1 { font-size: 30px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.
 .lead { font: 13px var(--mono); color: var(--muted); margin: 10px 0 32px; }
 
 /* -- seznam projektů -- */
+.group + .group { margin-top: 30px; }
+.group-title {
+	display: flex; align-items: center; gap: 8px; margin: 0 0 10px;
+	font: 400 11px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+}
+.group-title svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: .85; }
 .projects { list-style: none; border-top: 1px solid var(--line); }
 .projects li { border-bottom: 1px solid var(--line); }
 .projects a {
